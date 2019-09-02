@@ -34,4 +34,5 @@
 + `GET /api/shops/:id` - return all products sold by the shop
 
 ### favorites
-+ `GET /api/favorites`
++ `GET /api/favorites/:userId` - return all favorited items by the user
++ `POST /api/favorites` - add a favorite
