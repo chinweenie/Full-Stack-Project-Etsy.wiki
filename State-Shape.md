@@ -1,4 +1,3 @@
-```js
 {
     entities: {
         products: {
@@ -37,7 +36,8 @@
             1: {
                 id: 1,
                 favoriteableType: 'products',
-                favoriteableId: 32
+                favoriteableId: 32,
+                user_id: 3
             }
         },
         categories: {
