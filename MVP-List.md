@@ -10,7 +10,8 @@ Epsy, and Etsy cline, is an application providing a wide range of unique handmad
   + Users can create a shop and stock products into the shop
   + Styling of navbar where categories, login/logout/signup buttons are located
 
-#### 4. Searches | Day 5 - 6
+#### 4. Searches and categories | Day 5 - 6
+  + Category show page shows all related products
   + Users can submit search queries and view a list of matching products
   + Users can input keywords in the search bar and view the autocomplete functionality return matching product links
 
